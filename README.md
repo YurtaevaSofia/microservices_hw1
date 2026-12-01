@@ -1,4 +1,4 @@
-# Домашнее задание «Микросервисы: принципы»
+# Домашнее задание «Микросервисы: принципы» - Юртаева Софья Вячеславовна
 
 [Условия задания](https://github.com/netology-code/micros-homeworks/blob/main/11-microservices-02-principles.md)
 
